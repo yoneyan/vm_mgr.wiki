@@ -1,10 +1,14 @@
-## Node インストール
-go get github.com/yoneyan/vm_mgr/node
+# インストール
+**golangをインストールしていることが必須条件となります**
+**NodeはLinux必須です。**
 
-## Controller インストール
-go get github.com/yoneyan/vm_mgr/controller
+## Node
+`go get github.com/yoneyan/vm_mgr/node`
 
-## Client インストール
-go get github.com/yoneyan/vm_mgr/client
+## Controller
+`go get github.com/yoneyan/vm_mgr/controller`
+
+## Client
+`go get github.com/yoneyan/vm_mgr/client`
 
 
