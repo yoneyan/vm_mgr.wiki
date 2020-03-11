@@ -11,7 +11,7 @@
 ## Create
 |user|pass|
 |---|---|
-|test1|test1|
+|test1|test1|  
 `./client user add test1 test1 -H 127.0.0.1:50200 -u test -p test`
 
 ## Remove
