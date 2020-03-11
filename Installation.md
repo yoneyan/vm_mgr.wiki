@@ -3,6 +3,8 @@
 **NodeはLinux必須です。**
 
 ## Node
+Ubuntuの場合は  
+`sudo apt install socat qemu-kvm libguestfs-tools`
 `go get github.com/yoneyan/vm_mgr/node`
 
 ## Controller
