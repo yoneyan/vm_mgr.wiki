@@ -58,3 +58,6 @@ Adminユーザ
 `node remove 0 -H 127.0.0.1:50200 -u test -p test`  
 **Stop**
 `node stop -H 127.0.0.1:50100 -u test -p test`  
+
+**Test**
+`vm create -n test100 -c 1 -m 1024 -P 11,,11, -s 10240,10240 -a false -r 10 -i test -I test -T 1 -g otaku`
