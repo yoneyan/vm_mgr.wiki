@@ -1,4 +1,5 @@
-RestAPI
+RestAPI  
+基本的に認証はBearerに書きます。  
 
 
 ## Token
@@ -8,3 +9,6 @@ RestAPI
 |GET|api/v1/token|Token Check|
 |DELETE|api/v1/token|Token Delete|
 
+## VM
+||URI|内容|
+|---|---|---|
