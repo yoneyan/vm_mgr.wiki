@@ -7,3 +7,9 @@
 
 ## WebSocket noVNC
 `http://localhost:8080/console/vnc.html?host=localhost&port=8081&path=api/[groupuuid]/[vmname]/vnc`
+
+## NodeのVMが起動しないとき
+`echo "allow all" | sudo tee /etc/qemu/${USER}.conf`
+`echo "include /etc/qemu/${USER}.conf" | sudo tee --append /etc/qemu/bridge.conf`
+`sudo chown root:${USER} /etc/qemu/${USER}.conf`
+`sudo chmod 640 /etc/qemu/${USER}.conf`
