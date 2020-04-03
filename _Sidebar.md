@@ -6,3 +6,6 @@
 [Group](https://github.com/yoneyan/vm_mgr/wiki/Group)  
 [VM](https://github.com/yoneyan/vm_mgr/wiki/VM)  
 [Token](https://github.com/yoneyan/vm_mgr/wiki/Token)  
+
+### API
+[RestAPI](https://github.com/yoneyan/vm_mgr/wiki/RestAPI-v1)
